@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "67152352796",
+    "project_id": "herguard-cdd3c",
+    "storage_bucket": "herguard-cdd3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:67152352796:android:04c75d10eeffa6f91c71d9",
+        "android_client_info": {
+          "package_name": "com.example.her_guard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "67152352796-jt3q6p19m8jauqqegmdcj0vk5d3cp8bu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.her_guard",
+            "certificate_hash": "ccb40c4a0b6f4821ef471091af6be0fa0f7876c9"
+          }
+        },
+        {
+          "client_id": "67152352796-ln20ildjcqbum48nk35m5kbj7beu0l3m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCriCoRimtgFAfMvpYQEpUVwQcfey6CJmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "67152352796-ln20ildjcqbum48nk35m5kbj7beu0l3m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
